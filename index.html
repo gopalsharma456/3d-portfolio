@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gopal Sharma — 3D Portfolio Resume</title>
+  <meta name="description"
+    content="Interactive 3D portfolio resume for Gopal Sharma, frontend developer focused on React, TypeScript, performance, and product engineering." />
+  <meta property="og:title" content="Gopal Sharma — 3D Portfolio Resume" />
+  <meta property="og:description"
+    content="A lightweight 3D-style portfolio presenting experience, skills, projects, and contact details." />
+  <meta property="og:type" content="website" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=cabinet-grotesk@500,700,800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <canvas class="mesh" id="bg-canvas" aria-hidden="true"></canvas>
+  <header>
+    <div class="container">
+      <div class="nav-shell glass">
+        <a class="brand" href="#top" aria-label="Gopal Sharma home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 14h13l-8 10 10 10H14l8-10-10-10Z"></path>
+              <path d="M31 14h5v20h-5"></path>
+            </svg>
+          </span>
+          <span>Gopal Sharma</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="ghost-btn" href="mailto:gopalsharma456@gmail.com">Email</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="container hero" id="top">
+      <div>
+        <div class="eyebrow">Software Engineer · React · React Native · Node.js</div>
+        <h1>Premium portfolio with a recruiter-friendly 3D first impression.</h1>
+        <p class="lead">Software Engineer building scalable web and mobile apps using JavaScript, React, React Native,
+          Node.js, and modern product engineering practices. Strong in performance optimization, REST APIs, databases,
+          responsive UI, and shipping product features in real business workflows.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Hire / Contact</a>
+          <a class="btn btn-secondary" href="#projects">View product work</a>
+        </div>
+        <div class="hero-meta">
+          <span>Thane, India</span>
+          <span>9833379656</span>
+          <span>gopalsharma456@gmail.com</span>
+        </div>
+      </div>
+
+      <div class="scene-wrap">
+        <canvas id="portfolio-canvas" aria-hidden="true"></canvas>
+        <div class="scene-stack">
+          <article class="float-card card-a">
+            <div class="card-top"><span class="badge">Current</span><span class="muted">Fyn Tune</span></div>
+            <h3>Insurance product frontend</h3>
+            <p>Built reusable React UIs for core insurance products and improved page load speed by around 30%.</p>
+            <div class="stats-row">
+              <div class="stat"><strong>30%</strong><span class="muted">speed gain</span></div>
+              <div class="stat"><strong>2025</strong><span class="muted">present role</span></div>
+            </div>
+          </article>
+          <article class="float-card card-b">
+            <div class="card-top"><span class="badge">Stack</span><span class="muted">Web + mobile</span></div>
+            <h3>React, RN, APIs</h3>
+            <p>Hands-on with React, React Native, TanStack Query, RTK Query, Tailwind, REST APIs, and product-focused
+              delivery.</p>
+          </article>
+          <!-- <article class="float-card card-c">
+            <div class="card-top"><span class="badge">Career</span><span class="muted">eClerx · Accenture</span></div>
+            <h3>Built from QA to engineering</h3>
+            <p>Background across QA, SEO, responsive UI, GIS analysis, and structured delivery gives strong execution
+              discipline.</p>
+          </article> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="experience">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Experience</div>
+          <h2>Professional timeline</h2>
+        </div>
+        <p>Interactive portfolios work best when the visual layer supports the content instead of hiding it, so the
+          timeline below keeps the resume easy to scan.</p>
+      </div>
+      <div class="timeline">
+        <article class="panel glass">
+          <time>Feb 2025 — Present</time>
+          <div>
+            <div class="meta">Fyn Tune Solutions Limited · Navi Mumbai</div>
+            <h3>Frontend Developer (Software Engineer)</h3>
+            <ul class="list">
+              <li>Built reusable, performant React UIs for core insurance products, improving page load speed by around
+                30% and supporting high-traffic usage.</li>
+              <li>Implemented mobile-first responsive interfaces and workflows with REST API integrations and
+                validation.</li>
+              <li>Used TanStack Query and RTK Query for efficient server-state management, reducing API calls and
+                improving user experience.</li>
+              <li>Worked in Agile sprints with code reviews, Git workflows, and CI/CD exposure for reliable releases.
+              </li>
+            </ul>
+          </div>
+        </article>
+        <article class="panel glass">
+          <time>Jul 2019 — Aug 2022</time>
+          <div>
+            <div class="meta">eClerx Services Limited · Navi Mumbai</div>
+            <h3>Technical Analyst</h3>
+            <ul class="list">
+              <li>Worked across development, QA, responsive UI, SEO, optimization, team management, and code reviews.
+              </li>
+            </ul>
+          </div>
+        </article>
+        <article class="panel glass">
+          <time>Jan 2019 — Jun 2019</time>
+          <div>
+            <div class="meta">Accenture India Limited · Navi Mumbai</div>
+            <h3>GIS Analyst</h3>
+            <ul class="list">
+              <li>Performed QA and analysis on GIS data using ArcGIS for network mapping and reporting.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="projects">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Projects</div>
+          <h2>Product work</h2>
+        </div>
+        <p>Premium portfolio layouts often spotlight a small number of clear case-study cards instead of cluttering the
+          page with too many shallow examples.</p>
+      </div>
+      <div class="grid-2">
+        <article class="panel glass">
+          <div class="meta">Feb 2025 — Sep 2025</div>
+          <h3>Life Insurance Product UI Revamp</h3>
+          <p class="muted">Revamped life insurance product UI and built rewards and recognition flows within the same
+            product, including role-based access and agent progress tracking.</p>
+        </article>
+        <article class="panel glass">
+          <div class="meta">Feb 2025 — Present</div>
+          <h3>Rewards and Recognition Module</h3>
+          <ul class="list">
+            <li>Developed module to create and track progress of agents for rewards and recognition.</li>
+            <li>Used ReactJS, TanStack Query, RTK Query, Tailwind CSS, React Hook Form, and REST APIs.</li>
+            <li>Delivered responsive, mobile-friendly UIs for web and mobile usage.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="skills">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Skills</div>
+          <h2>Stack and strengths</h2>
+        </div>
+        <p>A strong developer landing page typically keeps the stack visible, the claims concrete, and the contact path
+          close by for recruiters or hiring managers.</p>
+      </div>
+      <div class="grid-2">
+        <article class="panel glass">
+          <div class="meta">Core stack</div>
+          <div class="skill-cloud">
+            <span class="skill-chip">React.js</span><span class="skill-chip">React 18</span><span
+              class="skill-chip">React Hooks</span><span class="skill-chip">React Router</span><span
+              class="skill-chip">Next.js (basic)</span><span class="skill-chip">HTML5</span><span
+              class="skill-chip">CSS3</span><span class="skill-chip">Tailwind CSS</span><span class="skill-chip">React
+              Native</span><span class="skill-chip">Node.js</span><span class="skill-chip">Express.js
+              (basic)</span><span class="skill-chip">REST APIs</span><span class="skill-chip">MongoDB</span><span
+              class="skill-chip">SQL</span><span class="skill-chip">Git</span><span
+              class="skill-chip">GitHub</span><span class="skill-chip">Postman</span><span
+              class="skill-chip">Trello</span><span class="skill-chip">Jira</span><span class="skill-chip">Agile /
+              Scrum</span>
+          </div>
+        </article>
+        <div class="stack-grid">
+          <article class="panel glass">
+            <div class="meta">Web engineering</div>
+            <h3>Reusable UI systems</h3>
+            <p class="muted">Performance optimization, responsive design, query-driven state management, and
+              maintainable React architecture.</p>
+          </article>
+          <article class="panel glass">
+            <div class="meta">Mobile</div>
+            <h3>React Native workflows</h3>
+            <p class="muted">Navigation, state management, API integration, and mobile-first delivery thinking.</p>
+          </article>
+          <article class="panel glass">
+            <div class="meta">Product mindset</div>
+            <h3>Delivery discipline</h3>
+            <p class="muted">Agile sprints, code reviews, CI/CD exposure, and quality-focused release habits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="education">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Education</div>
+          <h2>Foundation</h2>
+        </div>
+        <p>Experience stays visually dominant, while education and certifications remain easy to verify in a compact,
+          clean layout.</p>
+      </div>
+      <div class="grid-3">
+        <article class="panel glass">
+          <div class="meta">Degree</div>
+          <h3>B.E. Computer Engineering</h3>
+          <p class="muted">Yadavrao Tasgaonkar College of Engineering and Management, Mumbai University · 2017.</p>
+        </article>
+        <article class="panel glass">
+          <div class="meta">Certification</div>
+          <h3>ReactJS Mastery</h3>
+          <p class="muted">Techpaathshala, Mumbai.</p>
+        </article>
+        <article class="panel glass">
+          <div class="meta">Certification</div>
+          <h3>Full Stack Web Development with Web3</h3>
+          <p class="muted">AlmaBetter, Online.</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:var(--space-5)">
+        <article class="panel glass">
+          <div class="meta">Languages</div>
+          <h3>English and Hindi</h3>
+          <p class="muted">English (Professional), Hindi (Native).</p>
+        </article>
+        <article class="panel glass">
+          <div class="meta">Profiles</div>
+          <h3>Online presence</h3>
+          <p class="muted">LinkedIn: linkedin.com/in/gopalsharma456 <br>GitHub: github.com/gopalsharma456.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="contact">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2>Ready for deployment</h2>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <article class="panel glass">
+          <div class="meta">Reach out</div>
+          <h3 style="font-size:var(--text-xl);font-family:var(--font-display);letter-spacing:-.03em;">Gopal Sharma</h3>
+          <p class="muted" style="margin-top:.8rem;">Thane, India · 9833379656 · gopalsharma456@gmail.com</p>
+          <div class="hero-actions" style="margin-top:1.2rem;">
+            <a class="btn btn-primary" href="mailto:gopalsharma456@gmail.com">Email</a>
+            <a class="btn btn-secondary" href="https://linkedin.com/in/gopalsharma456/" target="_blank"
+              rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-secondary" href="https://github.com/gopalsharma456" target="_blank"
+              rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>Premium 3D portfolio for Gopal Sharma, designed as a polished static landing page with lightweight canvas-based
+      motion.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
